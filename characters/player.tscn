@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://dhejuwmge3peo"]
+
+[ext_resource type="Script" uid="uid://cta7tlkx4h2x0" path="res://characters/Player.cs" id="1_3eadt"]
+[ext_resource type="Texture2D" uid="uid://bndiixuukbpog" path="res://art/BomberBots_Free_Ver/White_Bot_SpriteSheet_Free.png" id="1_dnjla"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dnjla"]
+size = Vector2(10, 10)
+
+[node name="Player" type="CharacterBody2D"]
+script = ExtResource("1_3eadt")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_dnjla")
+hframes = 8
+vframes = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_dnjla")
